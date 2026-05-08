@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-image: url('background.jpg'); /* Ensure background image is in extension folder */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div id="popupContainer" class="container">
+        <h2>Phishing URL Detector</h2>
+        <input type="text" id="urlInput" placeholder="Enter URL here">
+        <button id="checkButton">Check URL</button>
+        <div id="resultContainer">
+            <p id="result"></p>
+            <h3>Extracted Features:</h3>
+            <div id="featureList"></div>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+body {
+    width: 350px;
+    font-family: Arial, sans-serif;
+    background-image: url('background.jpg'); /* Ensure background image is present in extension folder */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    padding: 10px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+    border-radius: 10px;
+    margin: 20px;
+}
+
+#urlInput {
+    width: 90%;
+    padding: 5px;
+    margin: 10px 0;
+}
+
+#checkButton {
+    padding: 8px 15px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#checkButton:hover {
+    background-color: #0056b3;
+}
+
+#resultContainer {
+    margin-top: 10px;
+}
+
+.result {
+    font-weight: bold;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.safe {
+    background-color: green;
+    color: white;
+}
+
+.phishing {
+    background-color: red;
+    color: white;
+}
+
+.error {
+    background-color: orange;
+    color: black;
+}
+
+.feature {
+    padding: 5px;
+    margin: 3px 0;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.high-risk {
+    background-color: red;
+    color: white;
+}
+
+.medium-risk {
+    background-color: yellow;
+    color: black;
+}
+
+.low-risk {
+    background-color: green;
+    color: white;
+}

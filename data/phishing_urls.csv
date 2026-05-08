@@ -1,0 +1,214 @@
+url,label
+http://phishing-attack-site.com,0
+http://malware-spreading-site.com,0
+http://fake-banking-login.com,0
+http://untrusted-site-warning.com,0
+http://click-now-win-prize.com,0
+http://paypal-verification-fake.com,0
+http://hacked-facebook-login.com,0
+http://credit-card-stealer.com,0
+http://email-phishing-scam.com,0
+http://suspicious-domain-login.com,0
+http://malicious-attachment.com,0
+http://fake-virus-alert.com,0
+http://security-update-required.com,0
+http://account-recovery-fake.com,0
+http://banking-phishing-page.com,0
+http://unusual-login-activity.com,0
+http://fake-bitcoin-wallet.com,0
+http://free-giftcard-now.com,0
+http://spoofed-website-login.com,0
+http://your-email-has-been-hacked.com,0
+http://0paypal.com	,0
+http://accountingsure.com,	0
+http://alamatpaypal.com	,0
+http://amazon-update.xyz,	0
+http://appleid-fmi.com	,0
+http://appleid-verify.com,	0
+http://banksecurelogin.com,	0
+http://billing-update.com	,0
+http://confirm-paypal.com	,0
+http://ebay-secure-login.com,	0
+http://facebook-login.com	,0
+http://google-security.com	,0
+http://login-verification.com,	0
+http://microsoft-support.com,	0
+http://netflix-account.com	,0
+http://paypal-confirmation.com,	0
+http://secure-bank.com	,0
+http://secure-ebay.com	,0
+http://secure-facebook.com,	0
+http://secure-google.com	,0
+http://secure-paypal.com	,0
+http://secure-verify.com	,0
+http://security-update.com	,0
+http://service-login.com	,0
+http://signin-alert.com	,0
+http://update-billing.com,	0
+http://verify-account.com,	0
+http://verify-paypal.com,	0
+http://webmail-login.com,	0
+http://www.account-update.com,	0
+http://www.bankofamerica-secure.com,	0
+http://www.chasebank-secure.com	,0
+http://www.citibank-secure.com	,0
+http://www.ebay-account.com	,0
+http://www.facebook-security.com,	0
+http://www.google-account.com	,0
+http://www.hsbc-secure.com	,0
+http://www.login-secure.com	,0
+http://www.microsoft-account.com,	0
+http://www.netflix-secure.com	,0
+http://www.paypal-security.com	,0
+http://www.secure-amazon.com	,0
+http://www.secure-bankofamerica.com,	0
+http://www.secure-chase.com	,0
+http://www.secure-citibank.com,	0
+http://www.secure-ebay.com	,0
+http://www.secure-facebook.com,	0
+http://www.secure-google.com	,0
+http://www.secure-hsbc.com	,0
+http://www.secure-login.com	,0
+http://www.secure-microsoft.com,	0
+http://www.secure-netflix.com	,0
+http://www.secure-paypal.com,	0
+http://www.secure-update.com,	0
+http://www.security-alert.com,	0
+http://www.security-update.com,	0
+http://www.service-update.com	,0
+http://www.signin-secure.com	,0
+http://www.update-account.com,	0
+http://www.update-billing.com,	0
+http://www.verify-login.com	,0
+http://www.webmail-secure.com,	0
+http://your-account.com	,0
+https://account-confirmation.com,	0
+https://account-security.com	,0
+https://account-update.com	,0
+https://bankofamerica-login.com,	0
+https://billing-update.com	,0
+https://chasebank-login.com	,0
+https://confirm-login.com	,0
+https://ebay-security.com	,0
+https://facebook-account.com	,0
+https://google-login.com	,0
+https://login-alert.com	,0
+https://login-update.com,	0
+https://microsoft-login.com,	0
+https://netflix-login.com	,0
+https://paypal-login.com	,0
+https://secure-account.com	,0
+https://secure-banking.com	,0
+https://secure-ebay.com	,0
+https://secure-facebook.com,	0
+https://secure-google.com	,0
+https://secure-login.com	,0
+https://secure-microsoft.com,	0
+https://secure-netflix.com	,0
+https://secure-paypal.com	,0
+https://security-alert.com	,0
+https://service-update.com	,0
+https://signin-update.com	,0
+https://update-login.com	,0
+https://verify-account.com	,0
+https://verify-login.com	,0
+https://webmail-update.com	,0
+https://www.account-confirmation.com,	0
+https://www.bankofamerica-login.com	,0
+https://www.chasebank-login.com,	0
+https://www.ebay-security.com,0
+https://www.facebook-account.com,0
+https://www.google-login.com,0
+https://www.microsoft-login.com,	0
+https://www.netflix-login.com,0
+https://www.paypal-login.com,0
+http://secure-login.sbi.com,	0
+https://update-account.hdfcbank.net	,0
+http://verification.icicibank.org	,0
+https://signin.axisbank.in,	0
+http://account-update.pnb.in,	0
+https://secure.kotakbank.com	,0
+http://kyc-update.bankofbaroda.net	,0
+https://login-unionbank.org	,0
+http://confirm-payment.paytm.in,	0
+https://billing.phonepe.in,	0
+http://secure-login.idbi.com	,0
+https://update-account.yesbank.net,	0
+http://verification.canarabank.org	,0
+https://signin.indusindbank.in,	0
+http://account-update.bankofindia.in,	0
+https://secure.federalbank.com	,0
+http://kyc-update.centralbank.net,	0
+https://login.iob.org,	0
+http://confirm-payment.bob.in	,0
+https://billing.airtelpaymentsbank.in	,0
+http://secure-login.obc.com	,0
+https://update-account.uco.net,	0
+http://verification.unionbankofindia.org,	0
+https://signin.syndicatebank.in	,0
+http://account-update.corporationbank.in	,0
+https://secure.andhrabank.com,	0
+http://kyc-update.indianbank.net,	0
+https://login.vijayabank.org,	0
+http://confirm-payment.dena.in,	0
+https://billing.hsbcindia.in,	0
+http://secure-login.citibank.com	,0
+https://update-account.dbsbank.net,	0
+http://verification.scb.org	,0
+https://signin.rblbank.in,	0
+http://account-update.bandhanbank.in,	0
+https://secure.idfcbank.com,	0
+http://kyc-update.janabank.net,	0
+https://login.saraswatbank.org,	0
+http://confirm-payment.tmbank.in,	0
+https://billing.kvb.in	,0
+http://secure-login.lvbank.com	,0
+https://update-account.dhanbank.net,	0
+http://verification.svcbank.org,	0
+https://signin.kalupurbank.in,	0
+http://account-update.meghalayanbank.in,	0
+https://secure.nainitalbank.com,	0
+http://kyc-update.apmaheshbank.net,	0
+https://login.capitalbank.org	,0
+http://confirm-payment.cityunionbank.in,	0
+https://billing.dcb.in	,0
+http://secure-login.esafbank.com,	0
+https://update-account.fincarebank.net,	0
+http://verification.jkbank.org,	0
+https://signin.karnatakabank.in,	0
+http://account-update.kbsbank.in,	0
+https://secure.kdcbank.com	,0
+http://kyc-update.kotakmahindrabank.net,	0
+https://login.mscbank.org,	0
+http://confirm-payment.nscbank.in,	0
+https://billing.psbindia.in,	0
+http://secure-login.rbkbank.com	,0
+https://update-account.saraswatbank.net,	0
+http://verification.sbiuk.org	,0
+https://signin.southindianbank.in.	0
+http://account-update.tnscbank.in,	0
+https://secure.ubgbank.com,	0
+http://kyc-update.ucobank.net,	0
+https://login.utkarshbank.org,	0
+http://confirm-payment.vasbank.in,	0
+https://billing.waingangabank.in,	0
+http://secure-login.yesbankltd.com,	0
+https://update-account.zila.bank.net,	0
+http://verification.abhyudayabank.org	,0
+https://signin.akolajanatabank.in	,0
+http://account-update.apexbank.in	,0
+https://secure.apgvbank.com	,0
+http://kyc-update.assamgrameenbank.net	,0
+https://login.bangkokbank.org	,0
+http://confirm-payment.barodagraminbank.in,	0
+https://billing.basseinbank.in	,0
+http://secure-login.bihargraminbank.com	,0
+https://update-account.bom.net,	0
+http://verification.catholicbank.org,	0
+https://signin.centralbankofindia.in,	0
+http://account-update.chaitanyagodavari.in,	0
+https://secure.chinabank.com	,0
+http://kyc-update.csb.net,	0
+https://login.dbs.org,	0
+http://confirm-payment.dcbank.in,	0
+https://billing.dhanlaxmibank	,0

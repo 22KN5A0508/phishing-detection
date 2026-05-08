@@ -1,0 +1,9 @@
+flask
+numpy
+pandas
+scikit-learn
+requests
+tldextract
+joblib
+flask_cors
+xgboost

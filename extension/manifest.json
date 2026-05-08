@@ -1,0 +1,35 @@
+{
+    "manifest_version": 3,
+    "name": "URL Legitimacy Checker",
+    "version": "1.0",
+    "description": "A browser extension to check if a URL is phishing or legitimate.",
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icons/icon128.png",
+        "default_title": "Check URL"
+    },
+    "permissions": [
+        "activeTab",
+        "storage",
+        "notifications",
+        "webRequest"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "host_permissions": ["http://127.0.0.1:5000/*"],
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    },
+    "web_accessible_resources": [
+        {
+            "resources": ["background.jpg"],
+            "matches": ["<all_urls>"]
+        }
+    ]
+}
